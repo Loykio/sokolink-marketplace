@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SokoLink - Buy & Sell in Kenya</title>
+<style>
+*{box-sizing:border-box;font-family:Arial,sans-serif}
+body{margin:0;background:#f4f6f8;color:#17202a}
+header{background:#0a7a42;color:white;padding:18px;position:sticky;top:0;z-index:10}
+header h1{margin:0;font-size:28px}
+header p{margin:4px 0 14px}
+.search{display:flex;gap:8px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #ccd3d9;border-radius:12px;font-size:16px}
+button{border:0;border-radius:12px;padding:13px 16px;background:#ff8a00;color:white;font-weight:bold;cursor:pointer}
+.categories{display:flex;gap:8px;overflow:auto;padding:14px}
+.categories button{background:white;color:#0a7a42;white-space:nowrap;border:1px solid #0a7a42}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;padding:0 14px 90px}
+.card{background:white;border-radius:18px;overflow:hidden;box-shadow:0 3px 14px #0002}
+.card img{width:100%;height:180px;object-fit:cover}
+.content{padding:15px}
+.price{color:#0a7a42;font-size:22px;font-weight:bold}
+.location{color:#68737d}
+.actions{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;margin-top:13px}
+.actions button{padding:11px 4px;font-size:14px}
+.call{background:#17202a}.whatsapp{background:#25d366}.chat{background:#0a7
